@@ -5,6 +5,7 @@ description: >-
   화면 주문서 초안으로 먼저 답한다. Use for /spec-flow:ui-order, "버튼 만들어줘",
   "좀 예쁘게 해줘", "폰에서도 되게 해줘", "ui-order 설정해줘",
   "프런트엔드 UI 기준 점검해줘", "clarify a vague UI request before building".
+disable-model-invocation: true
 license: MIT
 allowed-tools: Read, Glob, Grep, Bash
 metadata:
@@ -68,8 +69,7 @@ relevant slot as specified (a name or a number is given) or missing.
 [`references/order-template.md`](references/order-template.md):
 
 1. **질문** — at most 5, highest impact first (위계 / 오버레이 종류 / 예외 상태 /
-   반응형 before 색·모션). Each question offers a concrete default from
-   `checklist.md`.
+   반응형 before 색·모션). Each question offers a concrete default from `checklist.md`.
 2. **주문서 초안** — the request rewritten in the bracket format `[화면] [레이아웃]
    [내용] [부품] [상태] [토큰] [글자] [반응형] [접근성]`, relevant brackets only,
    every filled-in default marked `(기본값)`.

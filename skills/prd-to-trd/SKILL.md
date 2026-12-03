@@ -5,6 +5,7 @@ description: >-
   "PRD를 TRD로 분해해줘", "PRD 한 개를 컴포넌트별 TRD 로 쪼개줘",
   "scaffold TRDs from this product spec". TRD 를 Epic/Feature/Task 이슈로
   등록하는 것은 spec-flow:trd-to-issues.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Edit, Write, Grep
 metadata:

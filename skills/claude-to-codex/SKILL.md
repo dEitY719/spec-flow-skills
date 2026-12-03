@@ -6,6 +6,7 @@ description: >-
   /spec-flow:claude-to-codex, "이 phase 문서를 codex용으로 재구성해줘",
   "codex 에서 작업하기 최적화된 설계문서로 바꿔줘",
   "convert this phase doc into a scope-bounded work order for Codex".
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Write, Edit, Grep, Glob
 metadata:
@@ -46,8 +47,7 @@ Evaluate whether the phase document is already narrow and deterministic
 enough for one Codex pass. Default to a single output document — do not
 split by default. Split into multiple numbered documents only when a
 trigger condition in `references/output-and-split.md` is met; follow that
-file's split-axis guidance and prefer the minimum number of documents
-needed.
+file's split-axis guidance and prefer the minimum number of documents needed.
 
 ## Step 3: Write the Output File(s)
 
