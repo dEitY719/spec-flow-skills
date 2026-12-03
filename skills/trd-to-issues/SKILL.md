@@ -5,6 +5,7 @@ description: >-
   Milestone/Issue 를 대량 등록한다. Use for /spec-flow:trd-to-issues,
   "TRD를 마일스톤/이슈로 분해해줘", "TRD 로 이슈 일괄 등록",
   "decompose this TRD into issues". PRD → TRD 스캐폴드는 spec-flow:prd-to-trd.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Edit, Write, Grep
 metadata:
@@ -42,8 +43,7 @@ milestone-sized slice, Task = the issue actually filed). Extract:
 
 - Milestones — TRD-named structure first; if absent, write the proposed
   names into the dry-run plan under each `## Milestone:` heading so the
-  user reviews and edits or re-runs before `--apply`. Never block
-  mid-flow on a confirmation prompt.
+  user reviews and edits or re-runs before `--apply`. Never block mid-flow on a confirmation prompt.
 - Tasks — each must satisfy the criteria in
   `references/decomposition-rules.md` (≤ 3 ACs, unit-testable,
   independently committable). Items that fail the criteria are split

@@ -5,6 +5,7 @@ description: >-
   SSOT 추적 이슈로 등록한다. Use for /spec-flow:pr-to-ssot-issue,
   "예외 PR 을 SSOT 이슈로", "이 PR 의 PRD 갭을 이슈로 등록",
   "reverse-engineer this merged PR into a tracking issue".
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Edit, Write, Grep, Agent
 metadata:
